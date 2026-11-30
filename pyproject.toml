@@ -5,11 +5,16 @@ description = "DeepL"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
+    "black>=26.10.1",
     "graphviz>=0.21",
+    "isort>=9.0.2",
+    "langchain>=1.5.2",
+    "langchain-openai>=1.8.5",
     "matplotlib>=3.11.2",
     "mlxtend>=0.25.0",
     "numpy>=2.5.4",
     "pandas>=3.1.1",
+    "python-dotenv>=1.2.4",
     "requests>=2.34.2",
     "torch>=2.6.0",
     "torchaudio>=2.6.0",
